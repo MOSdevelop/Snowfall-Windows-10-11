@@ -1,0 +1,6 @@
+{
+  "name": "FrostScreen",
+  "description": "Interactive Windows desktop snow simulator and native Windows 10/11 transparent snow overlay generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
